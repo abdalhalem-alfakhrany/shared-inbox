@@ -1,1 +1,2 @@
 # shared-inbox
+a sass product for chat based customer service application that help customer service business by enabling multiple agents to access the same chat with the same mobile number without using whatsapp business api
