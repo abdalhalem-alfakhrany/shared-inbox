@@ -1,4 +1,4 @@
-package com.shared_inbox.service;
+package com.shared_inbox.chat_service.service;
 
 import org.springframework.web.socket.TextMessage;
 import org.springframework.web.socket.WebSocketSession;

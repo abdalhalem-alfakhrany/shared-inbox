@@ -1,8 +1,0 @@
-spring:
-  datasource:
-      url: 'jdbc:mysql://localhost:3306/shared_inbox-users'
-      username: root
-      password: admin
-  jpa:
-    hibernate:
-      ddl-auto: create-drop
